@@ -1,6 +1,6 @@
 Nothing to build in platform 'mb_usb_hdmi_top'
 
-18:13:05 **** Incremental Build of configuration Debug for project mb_ball ****
+18:19:09 **** Incremental Build of configuration Debug for project mb_ball ****
 make all 
 'Building file: ../src/lw_usb/MAX3421E.c'
 'Invoking: MicroBlaze gcc compiler'
@@ -29,20 +29,20 @@ C:/Users/adamj/Desktop/Vitis/Lab5/workspace2/mb_usb_hdmi_top/export/mb_usb_hdmi_
    32 | void SPI_init() {
       |      ^~~~~~~~
 ../src/lw_usb/MAX3421E.c: In function 'MAX3421E_Task':
-../src/lw_usb/MAX3421E.c:322:46: warning: suggest parentheses around comparison in operand of '&' [-Wparentheses]
-  322 |         if (XGpio_DiscreteRead(&Gpio_int, 1) & 0x01 == 0) {
+../src/lw_usb/MAX3421E.c:297:46: warning: suggest parentheses around comparison in operand of '&' [-Wparentheses]
+  297 |         if (XGpio_DiscreteRead(&Gpio_int, 1) & 0x01 == 0) {
       |                                              ^
 ../src/lw_usb/MAX3421E.c: In function 'MaxGpxHandler':
-../src/lw_usb/MAX3421E.c:358:14: warning: variable 'GPINIRQ' set but not used [-Wunused-but-set-variable]
-  358 |         BYTE GPINIRQ;
+../src/lw_usb/MAX3421E.c:333:14: warning: variable 'GPINIRQ' set but not used [-Wunused-but-set-variable]
+  333 |         BYTE GPINIRQ;
       |              ^~~~~~~
 ../src/lw_usb/MAX3421E.c: In function 'MAXbytes_wr':
 ../src/lw_usb/MAX3421E.c:107:1: warning: control reaches end of non-void function [-Wreturn-type]
   107 | }
       | ^
 ../src/lw_usb/MAX3421E.c: In function 'MAXbytes_rd':
-../src/lw_usb/MAX3421E.c:184:1: warning: control reaches end of non-void function [-Wreturn-type]
-  184 | }
+../src/lw_usb/MAX3421E.c:159:1: warning: control reaches end of non-void function [-Wreturn-type]
+  159 | }
       | ^
 'Finished building: ../src/lw_usb/MAX3421E.c'
 ' '
@@ -54,6 +54,6 @@ mb-gcc -Wl,-T -Wl,../src/lscript.ld -LC:/Users/adamj/Desktop/Vitis/Lab5/workspac
 'Invoking: MicroBlaze Print Size'
 mb-size mb_ball.elf  |tee "mb_ball.elf.size"
    text	   data	    bss	    dec	    hex	filename
-  14940	    440	   3388	  18768	   4950	mb_ball.elf
+  14952	    440	   3384	  18776	   4958	mb_ball.elf
 'Finished building: mb_ball.elf.size'
 ' '

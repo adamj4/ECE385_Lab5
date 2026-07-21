@@ -87,7 +87,7 @@ void MAXreg_wr(BYTE reg, BYTE val) {
 	Status = XSpi_Transfer(&SpiInstance, tbuf, rbuf, 2);
 	if (Status != XST_SUCCESS)
 			{
-				xil_printf ("Failed to write reg %d", Status);
+				xil_printf ("Failed to write val %d", Status);
 			}
 	XSpi_SetSlaveSelect(&SpiInstance, 0);
 }
@@ -121,8 +121,6 @@ BYTE MAXreg_rd(BYTE reg) {
 	BYTE rbuf[2];
 	tbuf[0] = reg;
 	tbuf[1] = 0;
-	xil_printf("tbuf: %x, %x, %x\n", tbuf[0], tbuf[1]);
-	xil_printf("rbuf: %x, %x, %x\n", rbuf[0], rbuf[1]);
 	Status = XSpi_SetSlaveSelect(&SpiInstance, 1);
 	u32 slave = XSpi_GetSlaveSelect(&SpiInstance);
 	xil_printf("slave: %x\n", slave);
@@ -133,10 +131,8 @@ BYTE MAXreg_rd(BYTE reg) {
 	Status = XSpi_Transfer(&SpiInstance, tbuf, rbuf, 2);
 	if (Status != XST_SUCCESS)
 			{
-				xil_printf ("Failed to write reg %d", Status);
+				xil_printf ("Failed to read %d", Status);
 			}
-	xil_printf("tbuf: %x, %x, %x\n", tbuf[0], tbuf[1]);
-	xil_printf("rbuf: %x, %x, %x\n", rbuf[0], rbuf[1]);
 	XSpi_SetSlaveSelect(&SpiInstance, 0);
 
 	return rbuf[1];
