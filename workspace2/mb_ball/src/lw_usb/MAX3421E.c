@@ -96,14 +96,33 @@ void MAXreg_wr(BYTE reg, BYTE val) {
 /* multiple-byte write */
 /* returns a pointer to a memory position after last written */
 BYTE* MAXbytes_wr(BYTE reg, BYTE nbytes, BYTE* data) {
-	//psuedocode:
-	//select MAX3421E (may not be necessary if you are using SPI peripheral)
-	//write reg + 2 via SPI
-	//write data[n] via SPI, where n goes from 0 to nbytes-1
-	//read return code from SPI peripheral 
-	//if return code != 0 print an error
-	//deselect MAX3421E (may not be necessary if you are using SPI peripheral)
-	//return (data + nbytes);
+    //psuedocode:
+    //select MAX3421E (may not be necessary if you are using SPI peripheral)
+    Status = XSpi_SetSlaveSelect(&SpiInstance, 1);
+    if (Status != XST_SUCCESS)
+		{
+			xil_printf ("Failed to select MAX3421E %d", Status);
+		}
+
+    BYTE tbuf[nbytes+1];
+    tbuf[0] = reg + 2;
+    memcpy(&tbuf[1], data, nbytes);
+
+
+    //write reg + 2 via SPI
+
+    //write data[n] via SPI, where n goes from 0 to nbytes-1
+    Status = XSpi_Transfer(&SpiInstance, tbuf, NULL, nbytes+1);
+    //read return code from SPI peripheral
+    //if return code != 0 print an error
+    if (Status != XST_SUCCESS) {
+        xil_printf ("Failed to multi-byte write val %d", Status);
+    }
+
+    //deselect MAX3421E (may not be necessary if you are using SPI peripheral)
+    XSpi_SetSlaveSelect(&SpiInstance, 0);
+    //return (data + nbytes);
+    return data + nbytes;
 }
 
 /* Single host register read        */
@@ -122,8 +141,6 @@ BYTE MAXreg_rd(BYTE reg) {
 	tbuf[0] = reg;
 	tbuf[1] = 0;
 	Status = XSpi_SetSlaveSelect(&SpiInstance, 1);
-	u32 slave = XSpi_GetSlaveSelect(&SpiInstance);
-	xil_printf("slave: %x\n", slave);
 	if (Status != XST_SUCCESS)
 		{
 			xil_printf ("Failed to select MAX3421E %d", Status);
@@ -152,6 +169,26 @@ BYTE* MAXbytes_rd(BYTE reg, BYTE nbytes, BYTE* data) {
 	//if return code != 0 print an error
 	//deselect MAX3421E (may not be necessary if you are using SPI peripheral)
 	//return (data + nbytes);
+
+	BYTE tbuf[nbytes + 1];
+	BYTE rbuf[nbytes + 1];
+	tbuf[0] = reg;
+	for (int i = 0; i < nbytes; i++) {
+		tbuf[i + 1] = 0;
+	}
+	Status = XSpi_SetSlaveSelect(&SpiInstance, 1);
+	if (Status != XST_SUCCESS)
+		{
+			xil_printf ("Failed to select MAX3421E %d", Status);
+		}
+	Status = XSpi_Transfer(&SpiInstance, tbuf, rbuf, nbytes + 1);
+	if (Status != XST_SUCCESS)
+			{
+				xil_printf ("Failed to read %d", Status);
+			}
+	XSpi_SetSlaveSelect(&SpiInstance, 0);
+	memcpy(data, &rbuf[1], nbytes);
+	return data + nbytes;
 }
 /* reset MAX3421E using chip reset bit. SPI configuration is not affected   */
 void MAX3421E_reset(void) {

@@ -28,3 +28,31 @@ platform generate
 platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
 platform clean
 platform generate
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform generate
+platform generate
+platform generate
+platform active {mb_usb_hdmi_top}
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform generate
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform generate
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform generate
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform clean
+platform generate
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform generate
+platform config -updatehw {C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb_hdmi_top.xsa}
+platform clean
+platform generate

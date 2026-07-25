@@ -10,11 +10,10 @@
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 
 source mb_usb_hdmi_top.tcl -notrace
-create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1002.629 ; gain = 118.348
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1004.441 ; gain = 120.285
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/adamj/Desktop/Vitis/Lab5/RD_hdmi_ip2020/hdmi_tx_1.0'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
-add_files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 1044.219 ; gain = 16.754
 Command: read_checkpoint -auto_incremental -incremental C:/Users/adamj/Desktop/Vitis/Lab5/microblaze/microblaze.srcs/utils_1/imports/synth_1/mb_intro_top.dcp
 INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/adamj/Desktop/Vitis/Lab5/microblaze/microblaze.srcs/utils_1/imports/synth_1/mb_intro_top.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
@@ -27,10 +26,10 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 71084
+INFO: [Synth 8-7075] Helper process launched with PID 13608
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1849.004 ; gain = 407.773
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1849.574 ; gain = 408.223
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'mb_usb_hdmi_top' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/mb_usb_hdmi_top.sv:14]
 INFO: [Synth 8-6157] synthesizing module 'hex_driver' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/hex_driver.sv:1]
@@ -44,26 +43,26 @@ INFO: [Synth 8-6157] synthesizing module 'nibble_to_hex' [C:/Users/adamj/Desktop
 INFO: [Synth 8-6155] done synthesizing module 'nibble_to_hex' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/hex_driver.sv:11]
 INFO: [Synth 8-6155] done synthesizing module 'hex_driver' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/hex_driver.sv:1]
 INFO: [Synth 8-6157] synthesizing module 'mb_usb' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:936]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_axi_uartlite_0_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_axi_uartlite_0_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_axi_uartlite_0_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_axi_uartlite_0_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_clk_wiz_1_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_clk_wiz_1_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_clk_wiz_1_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_axi_uartlite_0_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_axi_uartlite_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_axi_uartlite_0_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_axi_uartlite_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_clk_wiz_1_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_clk_wiz_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_clk_wiz_1_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_clk_wiz_1_0_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'mb_usb_concat_0' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/ip/mb_usb_concat_0/synth/mb_usb_concat_0.v:53]
 INFO: [Synth 8-6157] synthesizing module 'xlconcat_v2_1_4_xlconcat' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/ipshared/4b67/hdl/xlconcat_v2_1_vl_rfs.v:14]
 INFO: [Synth 8-6155] done synthesizing module 'xlconcat_v2_1_4_xlconcat' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/ipshared/4b67/hdl/xlconcat_v2_1_vl_rfs.v:14]
 INFO: [Synth 8-6155] done synthesizing module 'mb_usb_concat_0' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/ip/mb_usb_concat_0/synth/mb_usb_concat_0.v:53]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_gpio_usb_int_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_int_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_gpio_usb_int_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_int_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_gpio_usb_keycode_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_keycode_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_gpio_usb_keycode_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_keycode_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_gpio_usb_rst_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_rst_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_gpio_usb_rst_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_rst_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_mdm_1_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_mdm_1_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_mdm_1_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_mdm_1_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_microblaze_0_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_microblaze_0_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_microblaze_0_axi_intc_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_axi_intc_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_microblaze_0_axi_intc_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_axi_intc_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_gpio_usb_int_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_int_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_gpio_usb_int_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_int_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_gpio_usb_keycode_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_keycode_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_gpio_usb_keycode_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_keycode_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_gpio_usb_rst_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_rst_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_gpio_usb_rst_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_gpio_usb_rst_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_mdm_1_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_mdm_1_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_mdm_1_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_mdm_1_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_microblaze_0_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_microblaze_0_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_microblaze_0_axi_intc_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_axi_intc_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_microblaze_0_axi_intc_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_microblaze_0_axi_intc_0_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'mb_usb_microblaze_0_axi_periph_0' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1602]
 INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_1CNVJ1L' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:12]
 INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_1CNVJ1L' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:12]
@@ -81,59 +80,59 @@ INFO: [Synth 8-6157] synthesizing module 'm06_couplers_imp_1Y6O2J1' [c:/Users/ad
 INFO: [Synth 8-6155] done synthesizing module 'm06_couplers_imp_1Y6O2J1' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:804]
 INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_16FJ1YW' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2926]
 INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_16FJ1YW' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2926]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_xbar_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_xbar_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_xbar_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_xbar_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_xbar_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_xbar_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_xbar_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_xbar_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'mb_usb_xbar_0' is unconnected for instance 'xbar' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2651]
 WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'mb_usb_xbar_0' is unconnected for instance 'xbar' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2651]
 WARNING: [Synth 8-7023] instance 'xbar' of module 'mb_usb_xbar_0' has 40 connections declared, but only 38 given [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2651]
 INFO: [Synth 8-6155] done synthesizing module 'mb_usb_microblaze_0_axi_periph_0' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1602]
 INFO: [Synth 8-6157] synthesizing module 'microblaze_0_local_memory_imp_4XV58R' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2692]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_dlmb_bram_if_cntlr_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_bram_if_cntlr_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_dlmb_bram_if_cntlr_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_bram_if_cntlr_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_dlmb_v10_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_v10_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_dlmb_v10_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_v10_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_dlmb_bram_if_cntlr_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_dlmb_bram_if_cntlr_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_dlmb_v10_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_v10_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_dlmb_v10_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_dlmb_v10_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'mb_usb_dlmb_v10_0' is unconnected for instance 'dlmb_v10' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2838]
 WARNING: [Synth 8-7023] instance 'dlmb_v10' of module 'mb_usb_dlmb_v10_0' has 25 connections declared, but only 24 given [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2838]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_ilmb_bram_if_cntlr_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_bram_if_cntlr_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_ilmb_bram_if_cntlr_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_bram_if_cntlr_0_stub.v:5]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_ilmb_v10_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_v10_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_ilmb_v10_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_v10_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_ilmb_bram_if_cntlr_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_ilmb_bram_if_cntlr_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_bram_if_cntlr_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_ilmb_v10_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_v10_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_ilmb_v10_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_ilmb_v10_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'mb_usb_ilmb_v10_0' is unconnected for instance 'ilmb_v10' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2884]
 WARNING: [Synth 8-7023] instance 'ilmb_v10' of module 'mb_usb_ilmb_v10_0' has 25 connections declared, but only 24 given [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2884]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_lmb_bram_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_lmb_bram_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_lmb_bram_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_lmb_bram_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_lmb_bram_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_lmb_bram_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_lmb_bram_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_lmb_bram_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'rsta_busy' of module 'mb_usb_lmb_bram_0' is unconnected for instance 'lmb_bram' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2909]
 WARNING: [Synth 8-7071] port 'rstb_busy' of module 'mb_usb_lmb_bram_0' is unconnected for instance 'lmb_bram' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2909]
 WARNING: [Synth 8-7023] instance 'lmb_bram' of module 'mb_usb_lmb_bram_0' has 16 connections declared, but only 14 given [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2909]
 INFO: [Synth 8-6155] done synthesizing module 'microblaze_0_local_memory_imp_4XV58R' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:2692]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_rst_clk_wiz_1_100M_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_rst_clk_wiz_1_100M_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_rst_clk_wiz_1_100M_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_rst_clk_wiz_1_100M_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_rst_clk_wiz_1_100M_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_rst_clk_wiz_1_100M_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_rst_clk_wiz_1_100M_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_rst_clk_wiz_1_100M_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'mb_usb_rst_clk_wiz_1_100M_0' is unconnected for instance 'rst_clk_wiz_1_100M' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1538]
 WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'mb_usb_rst_clk_wiz_1_100M_0' is unconnected for instance 'rst_clk_wiz_1_100M' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1538]
 WARNING: [Synth 8-7023] instance 'rst_clk_wiz_1_100M' of module 'mb_usb_rst_clk_wiz_1_100M_0' has 10 connections declared, but only 8 given [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1538]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_spi_usb_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_spi_usb_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_spi_usb_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_spi_usb_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_spi_usb_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_spi_usb_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_spi_usb_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_spi_usb_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'io0_t' of module 'mb_usb_spi_usb_0' is unconnected for instance 'spi_usb' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1547]
 WARNING: [Synth 8-7071] port 'io1_o' of module 'mb_usb_spi_usb_0' is unconnected for instance 'spi_usb' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1547]
 WARNING: [Synth 8-7071] port 'io1_t' of module 'mb_usb_spi_usb_0' is unconnected for instance 'spi_usb' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1547]
 WARNING: [Synth 8-7071] port 'sck_t' of module 'mb_usb_spi_usb_0' is unconnected for instance 'spi_usb' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1547]
 WARNING: [Synth 8-7071] port 'ss_t' of module 'mb_usb_spi_usb_0' is unconnected for instance 'spi_usb' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1547]
 WARNING: [Synth 8-7023] instance 'spi_usb' of module 'mb_usb_spi_usb_0' has 33 connections declared, but only 28 given [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1547]
-INFO: [Synth 8-6157] synthesizing module 'mb_usb_timer_usb_axi_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_timer_usb_axi_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'mb_usb_timer_usb_axi_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/mb_usb_timer_usb_axi_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mb_usb_timer_usb_axi_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_timer_usb_axi_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mb_usb_timer_usb_axi_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/mb_usb_timer_usb_axi_0_stub.v:5]
 WARNING: [Synth 8-7071] port 'generateout0' of module 'mb_usb_timer_usb_axi_0' is unconnected for instance 'timer_usb_axi' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1576]
 WARNING: [Synth 8-7071] port 'generateout1' of module 'mb_usb_timer_usb_axi_0' is unconnected for instance 'timer_usb_axi' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1576]
 WARNING: [Synth 8-7071] port 'pwm0' of module 'mb_usb_timer_usb_axi_0' is unconnected for instance 'timer_usb_axi' [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1576]
 WARNING: [Synth 8-7023] instance 'timer_usb_axi' of module 'mb_usb_timer_usb_axi_0' has 26 connections declared, but only 23 given [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:1576]
 INFO: [Synth 8-6155] done synthesizing module 'mb_usb' (0#1) [c:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.gen/sources_1/bd/mb_usb/synth/mb_usb.v:936]
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/clk_wiz_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/clk_wiz_0_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'vga_controller' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/VGA_controller.sv:26]
 INFO: [Synth 8-6155] done synthesizing module 'vga_controller' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/VGA_controller.sv:26]
 WARNING: [Synth 8-7071] port 'sync' of module 'vga_controller' is unconnected for instance 'vga' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/mb_usb_hdmi_top.sv:97]
 WARNING: [Synth 8-7023] instance 'vga' of module 'vga_controller' has 8 connections declared, but only 7 given [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/mb_usb_hdmi_top.sv:97]
-INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/hdmi_tx_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-69984-LAPTOP-SP4K5KFB/realtime/hdmi_tx_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_0' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/hdmi_tx_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_0' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/.Xil/Vivado-16372-LAPTOP-SP4K5KFB/realtime/hdmi_tx_0_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'ball' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/ball.sv:18]
 INFO: [Synth 8-6155] done synthesizing module 'ball' (0#1) [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/ball.sv:18]
 INFO: [Synth 8-6157] synthesizing module 'color_mapper' [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.srcs/sources_1/imports/lab6_2_provided/design_source/Color_Mapper.sv:17]
@@ -241,18 +240,18 @@ WARNING: [Synth 8-7129] Port In54[0] in module xlconcat_v2_1_4_xlconcat is eithe
 WARNING: [Synth 8-7129] Port In55[0] in module xlconcat_v2_1_4_xlconcat is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1953.570 ; gain = 512.340
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1953.996 ; gain = 512.645
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1971.484 ; gain = 530.254
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1953.996 ; gain = 512.645
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1971.484 ; gain = 530.254
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1953.996 ; gain = 512.645
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 1971.484 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 1953.996 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -308,25 +307,25 @@ Parsing XDC File [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/d
 Finished Parsing XDC File [C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2084.215 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2044.270 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2084.215 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 2044.270 ; gain = 0.000
 WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'mb_block_i/spi_usb' at clock pin 'ext_spi_clk' is different from the actual clock period '10.000', this can lead to different synthesis results.
 WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'mb_block_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7s50csga324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -372,10 +371,10 @@ Applied set_property KEEP_HIERARCHY = SOFT for mb_block_i/concat. (constraint fi
 Applied set_property KEEP_HIERARCHY = SOFT for vga_to_hdmi. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for clk_wiz. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -385,14 +384,15 @@ Detailed RTL Component Info :
 	   3 Input   32 Bit       Adders := 2     
 	   2 Input   32 Bit       Adders := 1     
 	   2 Input   11 Bit       Adders := 2     
-	   2 Input   10 Bit       Adders := 6     
+	   2 Input   10 Bit       Adders := 8     
 +---Registers : 
 	               10 Bit    Registers := 6     
 	                1 Bit    Registers := 2     
 +---Multipliers : 
 	              32x32  Multipliers := 2     
 +---Muxes : 
-	   2 Input   10 Bit        Muxes := 5     
+	   2 Input   10 Bit        Muxes := 10    
+	   5 Input   10 Bit        Muxes := 2     
 	   4 Input    8 Bit        Muxes := 2     
 	   2 Input    8 Bit        Muxes := 2     
 	   5 Input    4 Bit        Muxes := 2     
@@ -440,7 +440,7 @@ DSP Report: operator color_instance/Red3 is absorbed into DSP color_instance/Red
 WARNING: [Synth 8-3917] design mb_usb_hdmi_top has port hex_segA[7] driven by constant 1
 WARNING: [Synth 8-3917] design mb_usb_hdmi_top has port hex_segB[7] driven by constant 1
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -469,19 +469,19 @@ Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-565] redefining clock 'Clk'
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:39 ; elapsed = 00:00:43 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:35 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:46 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:37 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:43 ; elapsed = 00:00:47 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Technology Mapping : Time (s): cpu = 00:00:33 ; elapsed = 00:00:37 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -499,37 +499,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished IO Insertion : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -596,42 +596,43 @@ Report Cell Usage:
 |17    |mb_usb_spi_usb               |     1|
 |18    |mb_usb_timer_usb_axi         |     1|
 |19    |mb_usb_xbar                  |     1|
-|20    |CARRY4                       |    31|
+|20    |CARRY4                       |    37|
 |21    |DSP48E1                      |     6|
-|22    |LUT1                         |    17|
-|23    |LUT2                         |    92|
+|22    |LUT1                         |     4|
+|23    |LUT2                         |   111|
 |24    |LUT3                         |    11|
-|25    |LUT4                         |    19|
-|26    |LUT5                         |    57|
-|27    |LUT6                         |    18|
+|25    |LUT4                         |    48|
+|26    |LUT5                         |    54|
+|27    |LUT6                         |    53|
 |28    |FDCE                         |    22|
-|29    |FDRE                         |    17|
-|30    |IBUF                         |     4|
-|31    |OBUF                         |    29|
+|29    |FDRE                         |    51|
+|30    |FDSE                         |     6|
+|31    |IBUF                         |     4|
+|32    |OBUF                         |    29|
 +------+-----------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 20 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:40 ; elapsed = 00:00:49 . Memory (MB): peak = 2084.215 ; gain = 530.254
-Synthesis Optimization Complete : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 2084.215 ; gain = 642.984
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:39 . Memory (MB): peak = 2045.891 ; gain = 512.645
+Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2045.891 ; gain = 604.539
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2084.215 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 37 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2045.891 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 43 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-140] Inserted 1 IBUFs to IO ports without IO buffers.
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2084.215 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2048.066 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Synth Design complete, checksum: aae31c67
+Synth Design complete, checksum: 92c79166
 INFO: [Common 17-83] Releasing license: Synthesis
 110 Infos, 132 Warnings, 1 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:51 ; elapsed = 00:00:57 . Memory (MB): peak = 2084.215 ; gain = 1020.270
+synth_design: Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 2048.066 ; gain = 983.449
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
 INFO: [Common 17-1381] The checkpoint 'C:/Users/adamj/Desktop/Vitis/Lab5/mb_usb/mb_usb.runs/synth_1/mb_usb_hdmi_top.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file mb_usb_hdmi_top_utilization_synth.rpt -pb mb_usb_hdmi_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Tue Jul 21 17:15:35 2026...
+INFO: [Common 17-206] Exiting Vivado at Wed Jul 22 21:23:26 2026...

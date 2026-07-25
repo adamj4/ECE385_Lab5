@@ -1,5 +1,14 @@
-18:19:09 **** Incremental Build of configuration Debug for project mb_ball ****
+21:29:47 **** Build of configuration Debug for project mb_ball ****
 make all 
+'Building file: ../src/lw_usb/HID.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/lw_usb/HID.o" -IC:/Users/adamj/Desktop/Vitis/Lab5/workspace2/mb_usb_hdmi_top/export/mb_usb_hdmi_top/sw/mb_usb_hdmi_top/standalone_microblaze_0/bspinclude/include -mno-xl-reorder -mlittle-endian -mxl-barrel-shift -mxl-pattern-compare -mcpu=v11.0 -mno-xl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/lw_usb/HID.d" -MT"src/lw_usb/HID.o" -o "src/lw_usb/HID.o" "../src/lw_usb/HID.c"
+../src/lw_usb/HID.c:10:1: warning: braces around scalar initializer
+   10 | HID_DEVICE hid_device = { { 0 } };
+      | ^~~~~~~~~~
+../src/lw_usb/HID.c:10:1: note: (near initialization for 'hid_device.addr')
+'Finished building: ../src/lw_usb/HID.c'
+' '
 'Building file: ../src/lw_usb/MAX3421E.c'
 'Invoking: MicroBlaze gcc compiler'
 mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/lw_usb/MAX3421E.o" -IC:/Users/adamj/Desktop/Vitis/Lab5/workspace2/mb_usb_hdmi_top/export/mb_usb_hdmi_top/sw/mb_usb_hdmi_top/standalone_microblaze_0/bspinclude/include -mno-xl-reorder -mlittle-endian -mxl-barrel-shift -mxl-pattern-compare -mcpu=v11.0 -mno-xl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/lw_usb/MAX3421E.d" -MT"src/lw_usb/MAX3421E.o" -o "src/lw_usb/MAX3421E.o" "../src/lw_usb/MAX3421E.c"
@@ -27,22 +36,40 @@ C:/Users/adamj/Desktop/Vitis/Lab5/workspace2/mb_usb_hdmi_top/export/mb_usb_hdmi_
    32 | void SPI_init() {
       |      ^~~~~~~~
 ../src/lw_usb/MAX3421E.c: In function 'MAX3421E_Task':
-../src/lw_usb/MAX3421E.c:297:46: warning: suggest parentheses around comparison in operand of '&' [-Wparentheses]
-  297 |         if (XGpio_DiscreteRead(&Gpio_int, 1) & 0x01 == 0) {
+../src/lw_usb/MAX3421E.c:330:46: warning: suggest parentheses around comparison in operand of '&' [-Wparentheses]
+  330 |         if (XGpio_DiscreteRead(&Gpio_int, 1) & 0x01 == 0) {
       |                                              ^
 ../src/lw_usb/MAX3421E.c: In function 'MaxGpxHandler':
-../src/lw_usb/MAX3421E.c:333:14: warning: variable 'GPINIRQ' set but not used [-Wunused-but-set-variable]
-  333 |         BYTE GPINIRQ;
+../src/lw_usb/MAX3421E.c:366:14: warning: variable 'GPINIRQ' set but not used [-Wunused-but-set-variable]
+  366 |         BYTE GPINIRQ;
       |              ^~~~~~~
-../src/lw_usb/MAX3421E.c: In function 'MAXbytes_wr':
-../src/lw_usb/MAX3421E.c:107:1: warning: control reaches end of non-void function [-Wreturn-type]
-  107 | }
-      | ^
-../src/lw_usb/MAX3421E.c: In function 'MAXbytes_rd':
-../src/lw_usb/MAX3421E.c:159:1: warning: control reaches end of non-void function [-Wreturn-type]
-  159 | }
-      | ^
 'Finished building: ../src/lw_usb/MAX3421E.c'
+' '
+'Building file: ../src/lw_usb/transfer.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/lw_usb/transfer.o" -IC:/Users/adamj/Desktop/Vitis/Lab5/workspace2/mb_usb_hdmi_top/export/mb_usb_hdmi_top/sw/mb_usb_hdmi_top/standalone_microblaze_0/bspinclude/include -mno-xl-reorder -mlittle-endian -mxl-barrel-shift -mxl-pattern-compare -mcpu=v11.0 -mno-xl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/lw_usb/transfer.d" -MT"src/lw_usb/transfer.o" -o "src/lw_usb/transfer.o" "../src/lw_usb/transfer.c"
+../src/lw_usb/transfer.c:14:1: warning: braces around scalar initializer
+   14 | EP_RECORD dev0ep = {{ 0 }};         //Endpoint data structure for uninitialized device during enumeration
+      | ^~~~~~~~~
+../src/lw_usb/transfer.c:14:1: note: (near initialization for 'dev0ep.epAddr')
+../src/lw_usb/transfer.c: In function 'XferInTransfer':
+../src/lw_usb/transfer.c:200:7: warning: unused variable 'tmpbyte' [-Wunused-variable]
+  200 |  BYTE tmpbyte;
+      |       ^~~~~~~
+../src/lw_usb/transfer.c:199:7: warning: unused variable 'i' [-Wunused-variable]
+  199 |  BYTE i;
+      |       ^
+'Finished building: ../src/lw_usb/transfer.c'
+' '
+'Building file: ../src/lw_usb_main.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/lw_usb_main.o" -IC:/Users/adamj/Desktop/Vitis/Lab5/workspace2/mb_usb_hdmi_top/export/mb_usb_hdmi_top/sw/mb_usb_hdmi_top/standalone_microblaze_0/bspinclude/include -mno-xl-reorder -mlittle-endian -mxl-barrel-shift -mxl-pattern-compare -mcpu=v11.0 -mno-xl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/lw_usb_main.d" -MT"src/lw_usb_main.o" -o "src/lw_usb_main.o" "../src/lw_usb_main.c"
+'Finished building: ../src/lw_usb_main.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -IC:/Users/adamj/Desktop/Vitis/Lab5/workspace2/mb_usb_hdmi_top/export/mb_usb_hdmi_top/sw/mb_usb_hdmi_top/standalone_microblaze_0/bspinclude/include -mno-xl-reorder -mlittle-endian -mxl-barrel-shift -mxl-pattern-compare -mcpu=v11.0 -mno-xl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
 ' '
 'Building target: mb_ball.elf'
 'Invoking: MicroBlaze gcc linker'
@@ -52,9 +79,9 @@ mb-gcc -Wl,-T -Wl,../src/lscript.ld -LC:/Users/adamj/Desktop/Vitis/Lab5/workspac
 'Invoking: MicroBlaze Print Size'
 mb-size mb_ball.elf  |tee "mb_ball.elf.size"
    text	   data	    bss	    dec	    hex	filename
-  14952	    440	   3384	  18776	   4958	mb_ball.elf
+  24408	    488	   3672	  28568	   6f98	mb_ball.elf
 'Finished building: mb_ball.elf.size'
 ' '
 
-18:19:11 Build Finished (took 1s.829ms)
+21:29:57 Build Finished (took 9s.303ms)
 

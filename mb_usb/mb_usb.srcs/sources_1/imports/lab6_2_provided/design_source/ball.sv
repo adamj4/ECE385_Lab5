@@ -47,11 +47,27 @@ module  ball
 
     always_comb begin
         Ball_Y_Motion_next = Ball_Y_Motion; // set default motion to be same as prev clock cycle 
-        Ball_X_Motion_next = Ball_X_Motion;
-
+        Ball_X_Motion_next = Ball_X_Motion;  
         //modify to control ball motion with the keycode
-        if (keycode == 8'h1A)
+        if (keycode == 8'h1A) begin // W 
+            Ball_X_Motion_next = 10'd0;
             Ball_Y_Motion_next = -10'd1;
+        end
+        else if (keycode == 8'd4) begin // A
+            Ball_X_Motion_next = -10'd1;
+            Ball_Y_Motion_next = 10'd0;
+        end
+        else if (keycode == 8'd7) begin // D
+            Ball_X_Motion_next = 10'd1;
+            Ball_Y_Motion_next = 10'd0;
+        end
+        else if (keycode == 8'd22) begin // S
+            Ball_X_Motion_next = 10'd0;
+            Ball_Y_Motion_next = 10'd1;
+        end
+            
+
+          
 
 
         if ( (BallY + BallS) >= Ball_Y_Max )  // Ball is at the bottom edge, BOUNCE!
@@ -61,8 +77,15 @@ module  ball
         else if ( (BallY - BallS) <= Ball_Y_Min )  // Ball is at the top edge, BOUNCE!
         begin
             Ball_Y_Motion_next = Ball_Y_Step;
-        end  
+        end
+          
+        if ((BallX + BallS) >= Ball_X_Max) 
+            Ball_X_Motion_next = (~Ball_X_Step + 1'b1);
+        else if ((BallX - BallS) <= Ball_X_Min)
+            Ball_X_Motion_next = Ball_X_Step;
        //fill in the rest of the motion equations here to bounce left and right
+       
+       
 
     end
 
@@ -75,7 +98,7 @@ module  ball
         if (Reset)
         begin 
             Ball_Y_Motion <= 10'd0; //Ball_Y_Step;
-			Ball_X_Motion <= 10'd1; //Ball_X_Step;
+			Ball_X_Motion <= 10'd0; //Ball_X_Step;
             
 			BallY <= Ball_Y_Center;
 			BallX <= Ball_X_Center;
